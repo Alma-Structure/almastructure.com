@@ -1,0 +1,115 @@
+:root {
+  --color-background: #f4f5f5;
+  --color-text: #202426;
+  --color-text-secondary: #747b7d;
+
+  --font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-size: 18px;
+  --line-height: 1.6;
+
+  --space-related: 8px;
+  --space-group: 32px;
+  --space-block: 64px;
+  --space-section: 128px;
+
+  --content-width: 800px;
+  --page-padding: 32px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  max-width: calc(var(--content-width) + var(--page-padding) * 2);
+  margin: 0;
+  padding: var(--space-group) var(--page-padding);
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* Site name → Works */
+main {
+  flex: 1;
+  margin-top: var(--space-section);
+}
+
+/* Works → first work */
+.work {
+  margin-top: var(--space-block);
+}
+
+.work + .work {
+  margin-top: var(--space-section);
+}
+
+.work-title {
+  margin-top: var(--space-related);
+}
+
+.work-description {
+  margin-top: var(--space-related);
+}
+
+.work-meta {
+  margin-top: var(--space-related);
+  color: var(--color-text-secondary);
+}
+
+.work-links {
+  margin-top: var(--space-group);
+}
+
+/* End of Works → footer */
+footer {
+  margin-top: var(--space-section);
+}
+
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-padding: 16px;
+  }
+}
