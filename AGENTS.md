@@ -264,6 +264,24 @@ As more works are added, the footer should naturally move downward with the cont
 
 ---
 
+## Brand Name
+
+When `Alma Structure` is used as a brand name, add `™`.
+
+`Alma Structure™`
+
+This applies to places such as:
+
+- the page `<title>`
+- the site name in the header
+
+Do not add `™` in:
+
+- descriptive text, such as the meta description
+- the copyright notice (`© Alma Structure`)
+
+---
+
 ## HTML
 
 Use semantic HTML.
