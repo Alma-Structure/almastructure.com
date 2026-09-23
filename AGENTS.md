@@ -266,9 +266,11 @@ As more works are added, the footer should naturally move downward with the cont
 
 ## Brand Name
 
-When `Alma Structure` is used as a brand name, add `™`.
+When `Alma Structure` is used as a brand name, add `™` preceded by a thin space (U+2009).
 
-`Alma Structure™`
+`Alma Structure&thinsp;™`
+
+In HTML, write the thin space as `&thinsp;` so it stays visible in the source.
 
 This applies to places such as:
 
