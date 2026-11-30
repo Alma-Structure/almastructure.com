@@ -235,8 +235,21 @@ A super-normal modification checker.
 
 Web Application · 2026
 
+judge.almastructure.com ↗  
 note ↗  
 GitHub ↗
+
+### Related links
+
+List related links in this order:
+
+1. The work itself, labeled with its domain name
+2. note
+3. GitHub
+
+Include only links that are published.
+
+Do not add placeholder links or non-clickable link text for unpublished destinations.
 
 Future works such as `02`, `03`, and later entries should be addable without redesigning the page.
 
