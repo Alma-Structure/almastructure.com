@@ -297,6 +297,16 @@ Do not add `™` in:
 
 ---
 
+## Files
+
+Place all files served by the website in `public/`.
+
+`public/` is the deployed directory. Anything placed there becomes publicly accessible.
+
+Keep repository files that are not part of the website, such as `AGENTS.md` and `.gitignore`, outside `public/`.
+
+---
+
 ## HTML
 
 Use semantic HTML.
