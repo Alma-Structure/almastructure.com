@@ -252,7 +252,7 @@ Keep the footer minimal.
 
 Current content:
 
-`© Alma Structure`
+`© 2026 Alma Structure`
 
 When the page contains little content, the footer should naturally sit near the bottom of the viewport.
 
@@ -280,7 +280,7 @@ This applies to places such as:
 Do not add `™` in:
 
 - descriptive text, such as the meta description
-- the copyright notice (`© Alma Structure`)
+- the copyright notice (`© 2026 Alma Structure`)
 
 ---
 
