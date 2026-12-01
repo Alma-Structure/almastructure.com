@@ -305,6 +305,10 @@ Place all files served by the website in `public/`.
 
 Keep repository files that are not part of the website, such as `AGENTS.md` and `.gitignore`, outside `public/`.
 
+Pushing to `main` deploys `public/` to production at `https://almastructure.com`.
+
+Do not push to `main` unless the change is intended to go live.
+
 ---
 
 ## Commits
@@ -337,6 +341,12 @@ Prefer appropriate elements such as:
 - links
 
 Keep the document structure simple and understandable.
+
+The site is currently a single page, so the site name in the header is the `h1`.
+
+Section headings, such as Works, are `h2`, and work titles are `h3`.
+
+Revisit this heading structure when the site expands to multiple pages.
 
 Do not add unnecessary wrapper elements solely for styling convenience.
 
