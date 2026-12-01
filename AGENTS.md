@@ -307,6 +307,18 @@ Keep repository files that are not part of the website, such as `AGENTS.md` and 
 
 ---
 
+## Commits
+
+Use `Alma Structure` as the author and committer name for all commits.
+
+Do not add `Co-Authored-By` trailers to commit messages.
+
+Do not add AI attribution, such as "Generated with …", to commit messages or pull request descriptions.
+
+This keeps the authorship of the work unified under Alma Structure. It is not intended to hide the use of AI tools.
+
+---
+
 ## HTML
 
 Use semantic HTML.
