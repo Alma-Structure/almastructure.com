@@ -311,6 +311,8 @@ Keep repository files that are not part of the website, such as `AGENTS.md` and 
 
 Use `Alma Structure` as the author and committer name for all commits.
 
+Use `hello@almastructure.com` as the author and committer email for all commits.
+
 Do not add `Co-Authored-By` trailers to commit messages.
 
 Do not add AI attribution, such as "Generated with …", to commit messages or pull request descriptions.
